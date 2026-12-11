@@ -1,4 +1,4 @@
-## hosinbaek.github.io
+## Hosin Jr. Baek
 
 Quality Assurance Engineer | Testing Analyst
 
